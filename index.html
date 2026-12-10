@@ -161,6 +161,8 @@ h3{font-family:var(--script);font-weight:400;font-size:calc(var(--w)*.14);line-h
 .aporte{margin-top:8px;padding:12px 26px 14px;background:rgba(6,5,4,.82);border-block:1px solid rgba(216,195,160,.35)}
 .aporte b{font-family:var(--disp);font-weight:500;font-size:44px;margin-right:6px}
 .aporte span{font-size:14px;color:var(--beige)}
+.pago{margin-top:12px;padding-top:10px;border-top:1px solid rgba(216,195,160,.2);font-size:17px}
+.pago a{display:flex;align-items:center;justify-content:center;min-height:44px;font:500 26px var(--disp);letter-spacing:.06em;color:var(--beige);text-underline-offset:5px}
 form{display:flex;flex-direction:column;gap:16px;width:100%;max-width:370px;margin-top:14px;text-align:left}
 label{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--beige);display:block;margin-bottom:6px}
 input,select{width:100%;min-height:52px;background:rgba(6,5,4,.78);border:1px solid rgba(216,195,160,.5);color:var(--marfil);padding:0 14px;font:500 18px var(--serif);font-variant-numeric:lining-nums;border-radius:0;-webkit-appearance:none;appearance:none}
@@ -274,6 +276,7 @@ footer{padding:10px 20px 96px;text-align:center;font-size:12px;letter-spacing:.2
     <div class="aporte rv d1">
       <p><b>$12</b> <span class="caps">por persona</span></p>
       <p>Incluye cena y regalo</p>
+      <p class="pago">Para el pago, comunícate al<a href="tel:+593995454425">0995454425</a></p>
     </div>
     <form class="rv d2" id="f">
       <div><label for="n">Tu nombre</label><input id="n" required autocomplete="name"></div>
