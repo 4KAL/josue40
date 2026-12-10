@@ -7,11 +7,16 @@ BEGIN:VEVENT
 UID:cumple40-josue-20261219@invitacion
 DTSTAMP:20261209T000000Z
 DTSTART:20261219T110000Z
-DTEND:20261220T050000Z
-SUMMARY:Cumpleaños 40 · Pastor Josué Mejía
+DTEND:20261219T170000Z
+SUMMARY:Hoy 2:00 pm: cumpleaños del Pastor Josué
 LOCATION:Fundación Henry Davis\, Puente 6
 DESCRIPTION:La celebración empieza a las 2:00 pm.\nVestimenta: negro\, b
  lanco y beige.\nUbicación: https://maps.app.goo.gl/qn2ejL5B67UmjaWx9\nIn
  vitación: https://4kal.github.io/josue40/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hoy 2:00 pm: cumpleaños del Pastor Josué
+TRIGGER:PT0M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
