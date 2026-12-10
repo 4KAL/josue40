@@ -3,14 +3,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#060504">
 <meta name="robots" content="noindex,nofollow">
-<title>Josué Otoniel · Sus 40 años</title>
+<title>Pastor Josué · Sus 40 años</title>
 <meta name="description" content="Sábado 19 de diciembre, 2:00 pm. Estás invitado.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_EC">
 <meta property="og:url" content="https://4kal.github.io/josue40/">
-<meta property="og:title" content="Josué Otoniel · Sus 40 años">
+<meta property="og:title" content="Pastor Josué · Sus 40 años">
 <meta property="og:description" content="Sábado 19 de diciembre, 2:00 pm. Estás invitado.">
-<meta property="og:image" content="https://4kal.github.io/josue40/img/og.jpg">
+<meta property="og:image" content="https://4kal.github.io/josue40/img/og.jpg?v=3">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -76,6 +76,7 @@ body.locked #thr{opacity:0}
 .cover-t.top b{display:block;font-family:var(--script);font-weight:400;font-size:calc(var(--w)*.115);line-height:1.15}
 .cover-t.bot{bottom:11%;font-size:14px;color:var(--marfil);animation:resp 2.6s ease-in-out infinite}
 @keyframes resp{50%{opacity:.4}}
+.cover-t .de{display:block;margin-top:10px;font-size:14px;line-height:1.9;color:var(--marfil);text-shadow:0 1px 8px #000}
 #intro.open .cover-t{opacity:0;animation:none}
 
 /* ===== secciones ===== */
@@ -118,6 +119,11 @@ h1{font-size:calc(var(--w)*.155);line-height:1.1;white-space:nowrap;padding:.08e
 .mazo figure.sale{transition:transform .35s ease-in,opacity .35s ease-in;opacity:0}
 .cuenta{font-size:13px;color:var(--beige)}
 
+/* VERSÍCULO */
+#versiculo{min-height:0;padding:64px 34px 40px;gap:30px}
+#versiculo blockquote p{font-size:calc(var(--w)*.062);line-height:1.5}
+#versiculo cite{display:block;margin-top:18px;font-style:normal;font-size:12px;color:var(--beige)}
+
 /* FECHA */
 .mes{font-size:17px;color:var(--beige)}
 .dia{font-family:var(--disp);font-weight:500;font-size:calc(var(--w)*.54);line-height:.82;letter-spacing:-.03em;margin:4px 0}
@@ -152,6 +158,9 @@ h3{font-family:var(--script);font-weight:400;font-size:calc(var(--w)*.14);line-h
 /* CONFIRMAR */
 .espera{font-size:calc(var(--w)*.2);line-height:1;padding:.05em .1em .15em}
 .limite{font-size:14px;color:var(--beige)}
+.aporte{margin-top:8px;padding:12px 26px 14px;background:rgba(6,5,4,.82);border-block:1px solid rgba(216,195,160,.35)}
+.aporte b{font-family:var(--disp);font-weight:500;font-size:44px;margin-right:6px}
+.aporte span{font-size:14px;color:var(--beige)}
 form{display:flex;flex-direction:column;gap:16px;width:100%;max-width:370px;margin-top:14px;text-align:left}
 label{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--beige);display:block;margin-bottom:6px}
 input,select{width:100%;min-height:52px;background:rgba(6,5,4,.78);border:1px solid rgba(216,195,160,.5);color:var(--marfil);padding:0 14px;font:500 18px var(--serif);font-variant-numeric:lining-nums;border-radius:0;-webkit-appearance:none;appearance:none}
@@ -182,7 +191,7 @@ footer{padding:10px 20px 96px;text-align:center;font-size:12px;letter-spacing:.2
     <span class="door l"><span class="paper"></span><span class="half"><span class="coin" data-ini></span></span></span>
     <span class="door r"><span class="paper"></span><span class="half"><span class="coin" data-ini></span></span></span>
     <span class="coin-sh" style="z-index:-1"></span>
-    <span class="cover-t top"><b class="foil">Estás invitado</b></span>
+    <span class="cover-t top"><b class="foil">Estás invitado</b><span class="de caps">Cumpleaños del<br>Pastor Josué</span></span>
     <span class="cover-t bot caps">Toca el sello</span>
   </button>
 </div>
@@ -199,6 +208,14 @@ footer{padding:10px 20px 96px;text-align:center;font-size:12px;letter-spacing:.2
       <p class="evento caps rv d3" data-b="evento"></p>
     </div>
     <div class="cue" aria-hidden="true"></div>
+  </section>
+
+  <section id="versiculo">
+    <img class="rama rv" src="img/rama.webp" alt="">
+    <blockquote class="rv d1">
+      <p>“Los ancianos que gobiernan bien, sean tenidos por dignos de doble honor, mayormente los que trabajan en predicar y enseñar.”</p>
+      <cite class="caps">1 Timoteo 5:17 RVR1960</cite>
+    </blockquote>
   </section>
 
   <section id="fecha">
@@ -254,8 +271,13 @@ footer{padding:10px 20px 96px;text-align:center;font-size:12px;letter-spacing:.2
     <img class="rama rv" src="img/rama.webp" alt="">
     <h2 class="espera script foil rv">Te esperamos</h2>
     <p class="limite caps rv d1" id="aviso">Confirma tu asistencia</p>
+    <div class="aporte rv d1">
+      <p><b>$12</b> <span class="caps">por persona</span></p>
+      <p>Incluye cena y regalo</p>
+    </div>
     <form class="rv d2" id="f">
       <div><label for="n">Tu nombre</label><input id="n" required autocomplete="name"></div>
+      <div><label for="t">Número de teléfono</label><input id="t" type="tel" required autocomplete="tel" maxlength="20" pattern="(?:[^0-9]*[0-9]){7,15}[^0-9]*" title="Escribe tu número completo, por ejemplo 0991234567"></div>
       <div><label for="p">Asistentes</label><select id="p"><option>1 persona</option><option>2 personas</option><option>3 personas</option><option>4 personas</option></select></div>
       <button class="btn" type="submit" id="enviar">Confirmar asistencia</button>
       <p class="estado" id="estado" role="status"></p>
@@ -270,7 +292,7 @@ footer{padding:10px 20px 96px;text-align:center;font-size:12px;letter-spacing:.2
 <script>
 /* ===== DATOS DE LA INVITACIÓN (lo único que cambia) ===== */
 const C={
-  nombre:"Josué Otoniel",
+  nombre:"Pastor Josué",
   apellidos:"Mejía Chacón",
   evento:"Sus 40 años",
   foto:"img/fotos/portada.webp",
@@ -288,7 +310,7 @@ const B={nombre:C.nombre,apellidos:C.apellidos,evento:C.evento,mes:fmt({month:"l
   hora:(d.getHours()%12||12)+":"+String(d.getMinutes()).padStart(2,"0")+(d.getHours()<12?" am":" pm"),anio:d.getFullYear(),lugar_html:C.lugar.join("<br>")};
 if(C.limite)aviso.textContent="Confirma antes del "+C.limite;
 document.querySelectorAll("[data-b]").forEach(e=>e.dataset.b==="lugar_html"?e.innerHTML=B.lugar_html:e.textContent=B[e.dataset.b]);
-document.querySelectorAll("[data-ini]").forEach(e=>e.textContent=C.nombre[0]);
+document.querySelectorAll("[data-ini]").forEach(e=>e.textContent=C.nombre.replace(/^Pastora? /,"")[0]);
 document.title=C.nombre+" · "+C.evento;
 foto.src=C.foto;
 mapa.href=/^https:/.test(C.mapa)?C.mapa:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(C.mapa);
@@ -337,7 +359,7 @@ f.addEventListener("submit",async e=>{e.preventDefault();
   if(!C.hoja){estado.textContent="La confirmación aún no está conectada.";return}
   enviar.disabled=true;estado.textContent="Enviando…";
   try{
-    const r=await fetch(C.hoja,{method:"POST",body:new URLSearchParams({nombre:n.value.trim(),asistentes:parseInt(p.value,10)})});
+    const r=await fetch(C.hoja,{method:"POST",body:new URLSearchParams({nombre:n.value.trim(),telefono:t.value.trim(),asistentes:parseInt(p.value,10)})});
     if(!(await r.json()).ok)throw 0;
     estado.textContent="¡Listo! Tu asistencia quedó registrada.";enviar.textContent="Confirmado";
   }catch(err){
