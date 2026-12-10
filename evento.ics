@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Invitacion//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cumple40-josue-20261219@invitacion
+DTSTAMP:20261209T000000Z
+DTSTART:20261219T110000Z
+DTEND:20261220T050000Z
+SUMMARY:Cumpleaños 40 · Pastor Josué Mejía
+LOCATION:Fundación Henry Davis\, Puente 6
+DESCRIPTION:La celebración empieza a las 2:00 pm.\nVestimenta: negro\, b
+ lanco y beige.\nUbicación: https://maps.app.goo.gl/qn2ejL5B67UmjaWx9\nIn
+ vitación: https://4kal.github.io/josue40/
+END:VEVENT
+END:VCALENDAR

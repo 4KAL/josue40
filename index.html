@@ -3,7 +3,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#060504">
 <meta name="robots" content="noindex,nofollow">
-<title>Invitación de cumpleaños</title>
+<title>Josué Otoniel · Sus 40 años</title>
+<meta name="description" content="Sábado 19 de diciembre, 2:00 pm. Estás invitado.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta property="og:url" content="https://4kal.github.io/josue40/">
+<meta property="og:title" content="Josué Otoniel · Sus 40 años">
+<meta property="og:description" content="Sábado 19 de diciembre, 2:00 pm. Estás invitado.">
+<meta property="og:image" content="https://4kal.github.io/josue40/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{
@@ -119,6 +130,11 @@ h1{font-size:calc(var(--w)*.155);line-height:1.1;white-space:nowrap;padding:.08e
 .count b{display:block;font-family:var(--disp);font-weight:500;font-size:calc(var(--w)*.085);line-height:1.15;font-variant-numeric:tabular-nums lining-nums}
 .count span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--beige)}
 
+.agendar{margin-top:14px;padding:12px 14px 14px;background:rgba(6,5,4,.86)}
+.agendar p{font-size:12px;color:var(--beige)}
+.agendar div{display:flex;justify-content:center;gap:10px}
+.agendar .btn{padding:0 14px;min-height:48px;margin-top:10px;font-size:13px;letter-spacing:.1em;white-space:nowrap}
+
 /* DETALLES: fotos en forma de arco */
 h2{font-size:calc(var(--w)*.22);line-height:1.1;padding:0 .1em .08em}
 .bloque{display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;margin-top:18px}
@@ -192,6 +208,13 @@ footer{padding:10px 20px 96px;text-align:center;font-size:12px;letter-spacing:.2
     <div class="cuando rv d2"><span class="caps" data-b="dia_sem"></span><span aria-hidden="true">·</span><span class="caps" data-b="hora"></span></div>
     <p class="anio rv d2" data-b="anio"></p>
     <div class="count rv d3" id="count" role="timer" aria-label="Cuenta regresiva"></div>
+    <div class="agendar rv d3">
+      <p class="caps">Agrégalo a tu calendario</p>
+      <div>
+        <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Cumplea%C3%B1os+40+%C2%B7+Pastor+Josu%C3%A9+Mej%C3%ADa&amp;dates=20261219T110000Z%2F20261220T050000Z&amp;details=La+celebraci%C3%B3n+empieza+a+las+2%3A00+pm.%0AVestimenta%3A+negro%2C+blanco+y+beige.%0AUbicaci%C3%B3n%3A+https%3A%2F%2Fmaps.app.goo.gl%2Fqn2ejL5B67UmjaWx9%0AInvitaci%C3%B3n%3A+https%3A%2F%2F4kal.github.io%2Fjosue40%2F&amp;location=Fundaci%C3%B3n+Henry+Davis%2C+Puente+6" target="_blank" rel="noopener">Google Calendar</a>
+        <a class="btn" href="evento.ics">iPhone</a>
+      </div>
+    </div>
   </section>
 
   <section id="detalles">
